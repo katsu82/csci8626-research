@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/jamccune/Documents/UNO/Coding/OpenGLTest/build/cmake_install.cmake",
+		"C:/Users/jamccune/Documents/UNO/Coding/OpenGLTest/build/_deps/glm-build/cmake_install.cmake",
+		"C:/Users/jamccune/Documents/UNO/Coding/OpenGLTest/build/_deps/glm-build/glm/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

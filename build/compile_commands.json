@@ -1,0 +1,32 @@
+[
+{
+  "directory": "C:/Users/jamccune/Documents/UNO/Coding/OpenGLTest/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles\\hello_window.dir\\includes_CXX.rsp -g -o CMakeFiles\\hello_window.dir\\openGLTest.cpp.obj -c C:\\Users\\jamccune\\Documents\\UNO\\Coding\\OpenGLTest\\openGLTest.cpp",
+  "file": "C:/Users/jamccune/Documents/UNO/Coding/OpenGLTest/openGLTest.cpp",
+  "output": "CMakeFiles/hello_window.dir/openGLTest.cpp.obj"
+},
+{
+  "directory": "C:/Users/jamccune/Documents/UNO/Coding/OpenGLTest/build",
+  "command": "C:\\mingw64\\bin\\gcc.exe  @CMakeFiles\\hello_window.dir\\includes_C.rsp -g -o CMakeFiles\\hello_window.dir\\glad.c.obj -c C:\\Users\\jamccune\\Documents\\UNO\\Coding\\OpenGLTest\\glad.c",
+  "file": "C:/Users/jamccune/Documents/UNO/Coding/OpenGLTest/glad.c",
+  "output": "CMakeFiles/hello_window.dir/glad.c.obj"
+},
+{
+  "directory": "C:/Users/jamccune/Documents/UNO/Coding/OpenGLTest/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles\\hello_window.dir\\includes_CXX.rsp -g -o CMakeFiles\\hello_window.dir\\particle.cpp.obj -c C:\\Users\\jamccune\\Documents\\UNO\\Coding\\OpenGLTest\\particle.cpp",
+  "file": "C:/Users/jamccune/Documents/UNO/Coding/OpenGLTest/particle.cpp",
+  "output": "CMakeFiles/hello_window.dir/particle.cpp.obj"
+},
+{
+  "directory": "C:/Users/jamccune/Documents/UNO/Coding/OpenGLTest/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles\\hello_window.dir\\includes_CXX.rsp -g -o CMakeFiles\\hello_window.dir\\Vector3.cpp.obj -c C:\\Users\\jamccune\\Documents\\UNO\\Coding\\OpenGLTest\\Vector3.cpp",
+  "file": "C:/Users/jamccune/Documents/UNO/Coding/OpenGLTest/Vector3.cpp",
+  "output": "CMakeFiles/hello_window.dir/Vector3.cpp.obj"
+},
+{
+  "directory": "C:/Users/jamccune/Documents/UNO/Coding/OpenGLTest/build/_deps/glm-build/glm",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles\\glm.dir\\includes_CXX.rsp -g -o CMakeFiles\\glm.dir\\detail\\glm.cpp.obj -c C:\\Users\\jamccune\\Documents\\UNO\\Coding\\OpenGLTest\\build\\_deps\\glm-src\\glm\\detail\\glm.cpp",
+  "file": "C:/Users/jamccune/Documents/UNO/Coding/OpenGLTest/build/_deps/glm-src/glm/detail/glm.cpp",
+  "output": "_deps/glm-build/glm/CMakeFiles/glm.dir/detail/glm.cpp.obj"
+}
+]

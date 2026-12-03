@@ -1,6 +1,6 @@
 #include "Vector3.h"
 
-  Vector3& Vector3::operator+=(const Vector3& rhs){
+  Vector3 Vector3::operator+=(const Vector3& rhs){
       x += rhs.x;
       y += rhs.y;
       z += rhs.z;
@@ -8,7 +8,7 @@
       return *this;
     }
 
-    Vector3& Vector3::operator-=(const Vector3& rhs){
+    Vector3 Vector3::operator-=(const Vector3& rhs){
       x -= rhs.x;
       y -= rhs.y;
       z -= rhs.z;
@@ -16,7 +16,7 @@
       return *this;
     }
 
-     Vector3& Vector3::operator*=(const float rhs){
+     Vector3 Vector3::operator*=(const float rhs){
       x *= rhs;
       y *= rhs;
       z *= rhs;
@@ -52,15 +52,15 @@
       return Vector3{x / l, y / l, z / l};
     }
 
- Vector3& operator+( Vector3 lhs, const Vector3& rhs){
+ Vector3 operator+( Vector3 lhs, const Vector3& rhs){
   return lhs += rhs;
 }
 
-Vector3 &operator-( Vector3 lhs, const Vector3& rhs){
+Vector3 operator-( Vector3 lhs, const Vector3& rhs){
   return lhs -= rhs;
 }
 
- Vector3& operator*( Vector3 lhs, const float rhs){
+ Vector3 operator*( Vector3 lhs, const float rhs){
   return lhs *= rhs;
 }
 
