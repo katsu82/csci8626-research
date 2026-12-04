@@ -10,7 +10,7 @@ class Particle
 {
 public:
     Particle() {};
-    Particle(const Vector3& pos, const Vector3& sc, const Vector3 orient, const glm::vec4 col);
+    Particle(const Vector3& pos, const Vector3& sc, const Vector3& orient, const glm::vec4& col);
     void update();
 
     Vector3 getScale()const {return scale; };
