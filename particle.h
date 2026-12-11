@@ -27,6 +27,9 @@ public:
 
     glm::mat4 getModel()const {return model;};
 
+    void setVelocity(const Vector3& v);
+    Vector3 getVelocity()const{return velocity;};
+
 
 private:
     float lifeTime;

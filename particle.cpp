@@ -54,3 +54,8 @@ void Particle::setColor(const glm::vec4& col)
     color = col;
     transformChange = true;
 }
+
+void Particle::setVelocity(const Vector3& v)
+{
+    velocity = v;
+}
