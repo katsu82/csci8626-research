@@ -12,7 +12,7 @@ FetchContent_MakeAvailable(glm)
 
 set(glfw3_DIR "Dependencies/GLFW/lib/cmake/glfw3")
 
-add_executable(hello_window openGLTest.cpp glad.c particle.cpp Vector3.cpp)
+add_executable(hello_window openGLTest.cpp glad.c particle.cpp Vector3.cpp fragmentShader.glsl vertexShader.glsl stb_image.h)
 
 target_include_directories(hello_window PRIVATE Dependencies)
 

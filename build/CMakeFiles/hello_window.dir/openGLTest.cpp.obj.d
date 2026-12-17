@@ -340,6 +340,43 @@ CMakeFiles/hello_window.dir/openGLTest.cpp.obj: \
  C:/Users/jamccune/Documents/UNO/Coding/OpenGLTest/build/_deps/glm-src/glm/ext/matrix_transform.hpp \
  C:/Users/jamccune/Documents/UNO/Coding/OpenGLTest/build/_deps/glm-src/glm/ext/matrix_transform.inl \
  C:/Users/jamccune/Documents/UNO/Coding/OpenGLTest/build/_deps/glm-src/glm/gtc/matrix_transform.inl \
+ C:/mingw64/include/c++/16.2.0/chrono \
+ C:/mingw64/include/c++/16.2.0/bits/chrono.h \
+ C:/mingw64/include/c++/16.2.0/ratio C:/mingw64/include/c++/16.2.0/ctime \
+ C:/mingw64/include/c++/16.2.0/bits/parse_numbers.h \
+ C:/mingw64/include/c++/16.2.0/bits/stl_algo.h \
+ C:/mingw64/include/c++/16.2.0/bits/algorithmfwd.h \
+ C:/mingw64/include/c++/16.2.0/bits/stl_heap.h \
+ C:/mingw64/include/c++/16.2.0/bits/uniform_int_dist.h \
+ C:/mingw64/include/c++/16.2.0/bits/stl_tempbuf.h \
+ C:/mingw64/include/c++/16.2.0/sstream \
+ C:/mingw64/include/c++/16.2.0/bits/sstream.tcc \
+ C:/mingw64/include/c++/16.2.0/bits/shared_ptr.h \
+ C:/mingw64/include/c++/16.2.0/bits/shared_ptr_base.h \
+ C:/mingw64/include/c++/16.2.0/bits/allocated_ptr.h \
+ C:/mingw64/include/c++/16.2.0/bits/refwrap.h \
+ C:/mingw64/include/c++/16.2.0/bits/unique_ptr.h \
+ C:/mingw64/include/c++/16.2.0/ext/aligned_buffer.h \
+ C:/mingw64/include/c++/16.2.0/ext/concurrence.h \
+ C:/mingw64/include/c++/16.2.0/bits/align.h \
+ C:/mingw64/include/c++/16.2.0/bits/chrono_io.h \
+ C:/mingw64/include/c++/16.2.0/format C:/mingw64/include/c++/16.2.0/array \
+ C:/mingw64/include/c++/16.2.0/charconv \
+ C:/mingw64/include/c++/16.2.0/locale \
+ C:/mingw64/include/c++/16.2.0/bits/locale_facets_nonio.h \
+ C:/mingw64/include/c++/16.2.0/x86_64-w64-mingw32/bits/time_members.h \
+ C:/mingw64/include/c++/16.2.0/x86_64-w64-mingw32/bits/messages_members.h \
+ C:/mingw64/include/c++/16.2.0/bits/codecvt.h \
+ C:/mingw64/include/c++/16.2.0/bits/locale_facets_nonio.tcc \
+ C:/mingw64/include/c++/16.2.0/bits/locale_conv.h \
+ C:/mingw64/include/c++/16.2.0/optional \
+ C:/mingw64/include/c++/16.2.0/bits/enable_special_members.h \
+ C:/mingw64/include/c++/16.2.0/span \
+ C:/mingw64/include/c++/16.2.0/bits/monostate.h \
+ C:/mingw64/include/c++/16.2.0/bits/formatfwd.h \
+ C:/mingw64/include/c++/16.2.0/bits/ranges_algobase.h \
+ C:/mingw64/include/c++/16.2.0/bits/unicode.h \
+ C:/mingw64/include/c++/16.2.0/bits/unicode-data.h \
  C:\Users\jamccune\Documents\UNO\Coding\OpenGLTest\particle.h \
  C:/Users/jamccune/Documents/UNO/Coding/OpenGLTest/build/_deps/glm-src/glm/gtx/euler_angles.hpp \
  C:/Users/jamccune/Documents/UNO/Coding/OpenGLTest/build/_deps/glm-src/glm/gtx/euler_angles.inl \
@@ -369,4 +406,19 @@ CMakeFiles/hello_window.dir/openGLTest.cpp.obj: \
  C:/Users/jamccune/Documents/UNO/Coding/OpenGLTest/build/_deps/glm-src/glm/detail/setup.hpp \
  C:/Users/jamccune/Documents/UNO/Coding/OpenGLTest/build/_deps/glm-src/glm/gtc/epsilon.inl \
  C:/Users/jamccune/Documents/UNO/Coding/OpenGLTest/build/_deps/glm-src/glm/gtx/compatibility.inl \
- C:\Users\jamccune\Documents\UNO\Coding\OpenGLTest\Vector3.h
+ C:\Users\jamccune\Documents\UNO\Coding\OpenGLTest\Vector3.h \
+ C:\Users\jamccune\Documents\UNO\Coding\OpenGLTest\file_util.h \
+ C:/mingw64/include/c++/16.2.0/fstream \
+ C:/mingw64/include/c++/16.2.0/x86_64-w64-mingw32/bits/basic_file.h \
+ C:/mingw64/include/c++/16.2.0/x86_64-w64-mingw32/bits/c++io.h \
+ C:/mingw64/include/c++/16.2.0/bits/fstream.tcc \
+ C:\Users\jamccune\Documents\UNO\Coding\OpenGLTest\stb_image.h \
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/stdarg.h \
+ C:/mingw64/x86_64-w64-mingw32/include/stdarg.h \
+ C:/mingw64/x86_64-w64-mingw32/include/_mingw_stdarg.h \
+ C:/mingw64/x86_64-w64-mingw32/include/string.h \
+ C:/mingw64/x86_64-w64-mingw32/include/sec_api/string_s.h \
+ C:/mingw64/include/c++/16.2.0/math.h \
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/emmintrin.h \
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/xmmintrin.h \
+ C:/mingw64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/mmintrin.h

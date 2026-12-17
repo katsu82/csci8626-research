@@ -69,17 +69,17 @@ std::vector<Vertex> loadHeightmapMesh(const char* filepath, float heightScale) {
     return vertices;
 }
 
-std::vector<Vertex> terrainVertices = loadHeightmapMesh("heightmap_example.png", 16);
+std::vector<Vertex> terrainVertices = loadHeightmapMesh("heightmap_example.png", 100);
 
 void initializeParticles()
 {
-	for(int i = 0; i < 30; i++)
+	for(int i = 0; i < 100; i++)
 	{
 		//particle position
-		float randomPosX = ((5 - -5) * (float) rand() / (RAND_MAX + 1)) + -5;
+		float randomPosX = ((20 - -20) * (float) rand() / (RAND_MAX + 1)) + -5;
 		//float randomPosY = ((5 - -5) * (float) rand() / (RAND_MAX + 1)) + -5;
 		float randomPosZ = ((5 - -5) * (float) rand() / (RAND_MAX + 1)) + -5;
-		Vector3 pos = Vector3{randomPosX, 4.0, randomPosZ};
+		Vector3 pos = Vector3{randomPosX, 100, randomPosZ};
 
 		/*
 		float randomScale1 = ((3 - 0.3) * (float) rand() / (RAND_MAX + 1)) + 0;
@@ -134,7 +134,7 @@ bool initialize()
 		return false;
 	}
 
-	view = glm::lookAt(glm::vec3(0, 0, -5), glm::vec3(0, 0, 0), glm::vec3(0, 1, 0));
+	view = glm::lookAt(glm::vec3(0, 100, -60), glm::vec3(0, 0, 0), glm::vec3(0, 1, 0));
 	projection = glm::perspective(glm::radians(80.0f), float(SCR_WIDTH/SCR_HEIGHT), 1.0f, 400.0f);
 	//model = glm::translate(glm::mat4(1.0f), glm::vec3(0, 1, 0));
 
